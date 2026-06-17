@@ -1,0 +1,141 @@
+{
+  "seo": {
+    "title": "Gabriel Oliveira | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Gabriel Oliveira, com objetivos profissionais, trilha de aprendizagem, habilidades, idiomas e contatos.",
+    "author": "Gabriel Oliveira",
+    "canonicalUrl": "https://exemplo.com/mapa-de-carreira/"
+  },
+  "profile": {
+    "name": "Gabriel Oliveira",
+    "headline": "Desenvolvedor Full-Stack Web",
+    "photo": "assets/images/ImgPerfil.jpeg",
+    "photoAlt": "Foto profissional de Gabriel Oliveira",
+    "summary": "Sempre fui apaixonado por tecnologia e pela sua capacidade de transformar a vida das pessoas. Minha formação em Mecatrônica desenvolveu minhas habilidades em resolução de problemas e pensamento analítico, despertando ainda mais meu interesse pela área de desenvolvimento de software. Atualmente, atuo no desenvolvimento de aplicações web com C# e bancos de dados, contribuindo para a criação de soluções que geram impacto real para os usuários. Além disso, valorizo o trabalho em equipe e a troca de conhecimentos como ferramentas essenciais para alcançar resultados de excelência.",
+    "cvUrl": "assets/images/curriculoGabrielCavalcante.pdf"
+  },
+  "contacts": [
+    {
+      "label": "gabrielcavalcantedeo@gmail.com",
+      "url": "mailto: gabrielcavalcantedeo@gmail.com"
+    },
+    {
+      "label": "linkedin.com/in/GabrielOliveira",
+      "url": "https://www.linkedin.com/in/gabrielcavaloliveira/"
+    },
+    {
+      "label": "github.com/GabrielC0liveira",
+      "url": "https://github.com/GabrielC0liveira"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "Analista de dados junior",
+      "description": "Após consolidar meus conhecimentos em desenvolvimento Front-End, pretendo ampliar minha atuação para a área de dados. A experiência com desenvolvimento de aplicações e manipulação de informações despertou meu interesse em compreender como os dados podem gerar insights estratégicos e apoiar a tomada de decisões. Dessa forma, busco evoluir para a posição de Analista de Dados Júnior, unindo minha base técnica em tecnologia à análise e interpretação de dados para gerar valor às organizações.",
+      "softSkills": [
+        "Pensamento analítico para interpretar dados e identificar padrões relevantes.",
+        "Adaptabilidade: lidar com novas ferramentas e metodologias que estão sempre surgindo.",
+        "Curiosidade para explorar dados e buscar novos aprendizados."
+      ],
+      "roadmap": [
+        "Excel Avançado",
+        "Power BI",
+        "Python",
+        "Estatística Básica",
+        "Banco de dados"
+      ]
+    },
+    {
+      "title": "Cientista de Dados",
+      "description": "A atuação em Ciência de Dados representa uma oportunidade de ampliar meu impacto na área de tecnologia. Nessa etapa da carreira, pretendo utilizar técnicas avançadas de análise, modelagem e inteligência artificial para transformar dados em conhecimento estratégico. Meu objetivo é desenvolver soluções que auxiliem na tomada de decisões, identifiquem oportunidades de melhoria e contribuam para a inovação e o crescimento das organizações.",
+      "softSkills": [
+        "Pensamento crítico para analisar dados e gerar insights estratégicos.",
+        "Criatividade para desenvolver soluções inovadoras.",
+        "Liderança para influenciar equipes e conduzir projetos orientados por dados."
+      ],
+      "roadmap": [
+        "Pandas",
+        "Machine Learning",
+        "Big Data",
+        "Cloud"
+      ]
+    },
+    {
+      "title": "Tech Lead",
+      "description": "Como objetivo de longo prazo, pretendo atuar como Tech Lead, combinando experiência técnica e capacidade de liderança para conduzir equipes no desenvolvimento de soluções inovadoras. Nessa posição, busco orientar profissionais, apoiar decisões estratégicas e garantir que os projetos sejam desenvolvidos com qualidade, eficiência e alinhamento aos objetivos da organização.",
+      "softSkills": [
+        "Colaboração para atuar de forma integrada com diferentes profissionais.",
+        "Negociação: Negociar com fornecedores e equipes para implementar soluções de segurança.",
+        "Comunicação clara para colaborar com a equipe e entender requisitos."
+      ],
+      "roadmap": [
+        "Arquitetura de Software",
+        "System Design",
+        "Metodologias Ágeis",
+        "Gestão de Projetos",
+        "Governança de Dados"
+      ]
+    }
+     
+  ],
+  "skillGroups": [
+    {
+      "title": "Competências Comportamentais",
+      "skills": [
+        {
+          "name": "Liderança",
+          "level": 93
+        },
+        {
+          "name": "Administração",
+          "level": 85
+        },
+        {
+          "name": "Planejamento estratégico",
+          "level": 85
+        },
+        {
+          "name": "Planejamento operacional",
+          "level": 90
+        }
+      ]
+    },
+    {
+      "title": "Competências Técnicas",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 90
+        },
+        {
+          "name": "React",
+          "level": 89
+        },
+        {
+          "name": "Node.js e APIs",
+          "level": 65
+        },
+        {
+          "name": "SQL",
+          "level": 80
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Git",
+    "Comunicacão",
+    "Documentacão",
+    "Power BI",
+    "Code review"
+  ],
+  "languages": [
+    {
+      "name": "Portugues",
+      "level": "Nativo"
+    },
+    {
+      "name": "Ingles",
+      "level": "Técnico"
+    }
+  ]
+}
