@@ -1,117 +1,110 @@
-# Mapa de Carreira
 
-Este repositório contém um site estático para apresentar um mapa de carreira em formato de currículo online. A página principal é o `index.html`, mas os dados exibidos na tela são carregados a partir do arquivo `assets/data/carreira.json`.
+<div align="center">
 
-A ideia do projeto é separar estrutura, dados e apresentação:
+#  Meu Mapa de Carreira
 
-- `index.html`: estrutura da página.
-- `assets/data/carreira.json`: textos, contatos, habilidades, idiomas, roadmap e link do currículo.
-- `assets/js/carreira-json.js`: lê o JSON e monta o conteúdo na página.
-- `assets/images/profile.jpg`: foto de perfil.
-- `assets/css/`: arquivos de estilo usados pelo layout.
+### Construindo meu futuro, uma etapa de cada vez.
 
-## Como atualizar os dados
+<img src="https://img.shields.io/badge/Desenvolvimento-Pessoal-2563EB?style=for-the-badge" alt="Desenvolvimento pessoal">
+<img src="https://img.shields.io/badge/Aprendizado-Contínuo-2563EB?style=for-the-badge" alt="Aprendizado contínuo">
 
-Para alterar as informações do mapa de carreira, edite o arquivo:
+<br><br>
 
-```text
-assets/data/carreira.json
-```
+Mais do que definir onde quero chegar, acredito que construir uma carreira envolve reconhecer minhas habilidades, explorar oportunidades e transformar objetivos em ações.
 
-Os principais campos são:
+Este projeto representa minha trajetória, minhas competências e os caminhos que pretendo construir profissionalmente.
 
-- `seo`: título, descrição, autor e URL canônica da página.
-- `profile`: nome, resumo, foto, texto alternativo da foto e link do currículo.
-- `contacts`: lista de contatos, como e-mail, LinkedIn e GitHub.
-- `careerSteps`: etapas do mapa de carreira, com descrição, soft skills e roadmap.
-- `skillGroups`: grupos de habilidades com nível de conhecimento.
-- `otherSkills`: outras competências.
-- `languages`: idiomas e níveis.
+<br>
 
-Depois de editar o JSON, confira se o arquivo continua válido. Atenção especial para:
+<a href="https://gabrielc0liveira.github.io/MapaCarreira/">
+  <img src="https://img.shields.io/badge/🌐_EXPLORAR_MEU_MAPA-2563EB?style=for-the-badge" alt="Explorar meu mapa">
+</a>
 
-- usar aspas duplas em textos e nomes de campos;
-- separar itens com vírgula;
-- evitar vírgula sobrando no último item de uma lista ou objeto;
-- manter os caminhos corretos para arquivos, como imagens e currículo.
+</div>
 
-## Currículo em PDF
+---
 
-Não se esqueça de anexar o curriculum vitae em português ao projeto.
+<div align="center">
 
-Uma sugestão é criar uma pasta para documentos, por exemplo:
+## 🌱 O início dessa jornada
 
-```text
-assets/docs/curriculo.pdf
-```
+O **Mapa de Carreira** surgiu durante uma atividade do **PROA**, com o objetivo de refletir sobre o futuro profissional e organizar um planejamento de carreira.
 
-Depois, atualize o campo `cvUrl` em `assets/data/carreira.json`:
+A partir de uma estrutura disponibilizada pelo professor, personalizei meu próprio mapa, reunindo informações sobre minha trajetória, competências e perspectivas para o futuro.
 
-```json
-"cvUrl": "assets/docs/curriculo.pdf"
-```
+Mais do que uma atividade acadêmica, o projeto representa uma oportunidade de refletir sobre minhas escolhas e reconhecer a importância do desenvolvimento contínuo.
 
-Antes de publicar, teste o botão **Baixar currículo em PDF** e confirme que o arquivo abre corretamente.
+</div>
 
-## Como testar localmente
+---
 
-Como o site carrega os dados com `fetch`, abrir o `index.html` diretamente pelo navegador pode não funcionar em alguns casos. O ideal é testar usando um servidor local.
+<div align="center">
 
-Se você tiver Python instalado, rode na raiz do repositório:
+##  Conheça meu projeto
 
-```bash
-python -m http.server 8000
-```
+Um espaço para apresentar minha identidade profissional, compartilhar minhas habilidades e visualizar os objetivos que fazem parte da minha jornada.
 
-Depois acesse:
+<br>
 
-```text
-http://localhost:8000
-```
+</div>
 
-Também é possível usar extensões como Live Server no VS Code.
+---
 
-Antes de considerar o site pronto, teste:
+<div align="center">
 
-- se o nome, resumo, habilidades, idiomas e mapa de carreira aparecem corretamente;
-- se a foto de perfil carrega;
-- se o currículo em PDF abre;
-- se todos os links de contato funcionam;
-- se os links internos do menu levam para as seções corretas;
-- se não há erros no console do navegador;
-- se a página funciona bem no celular e no computador.
+## 💻 Tecnologias utilizadas
 
-## Como publicar no GitHub Pages
+<img src="https://skillicons.dev/icons?i=html,css,js,github&theme=dark" alt="HTML, CSS, JavaScript e GitHub">
 
-1. Envie o repositório para o GitHub.
-2. No GitHub, abra o repositório.
-3. Vá em **Settings**.
-4. No menu lateral, clique em **Pages**.
-5. Em **Build and deployment**, selecione:
-   - **Source**: `Deploy from a branch`
-   - **Branch**: `main` ou `master`
-   - **Folder**: `/ (root)`
-6. Clique em **Save**.
+<br><br>
 
-Depois de alguns minutos, o GitHub Pages vai gerar uma URL parecida com:
+<img src="https://img.shields.io/badge/JSON-Organização_de_dados-374151?style=flat-square&logo=json&logoColor=white" alt="JSON">
+<img src="https://img.shields.io/badge/GitHub_Pages-Publicação-16A34A?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
 
-```text
-https://seu-usuario.github.io/nome-do-repositorio/
-```
+<br>
 
-Quando a página estiver publicada, atualize o campo `canonicalUrl` em `assets/data/carreira.json` com a URL real do GitHub Pages:
+O projeto utiliza HTML, CSS, JavaScript e JSON para organizar e apresentar as informações de maneira estruturada e interativa.
 
-```json
-"canonicalUrl": "https://seu-usuario.github.io/nome-do-repositorio/"
-```
+</div>
 
-## Checklist antes de entregar
+---
+<div align="center">
 
-- Atualizar todos os dados em `assets/data/carreira.json`.
-- Substituir a foto em `assets/images/profile.jpg`, se necessário.
-- Anexar o curriculum vitae em português.
-- Atualizar o campo `cvUrl` com o caminho correto do PDF.
-- Testar todos os links.
-- Testar o site localmente com servidor.
-- Publicar no GitHub Pages.
-- Abrir a URL publicada e testar tudo novamente.
+##  Sobre o desenvolvimento
+
+A aplicação foi construída a partir de um modelo fornecido durante as aulas do **PROA**, posteriormente personalizado para representar minha própria trajetória profissional.
+
+A organização dos dados em JSON permite atualizar as informações do mapa sem precisar alterar diretamente toda a estrutura da página.
+
+O projeto está publicado utilizando o **GitHub Pages**, tornando seu conteúdo acessível diretamente pelo navegador.
+
+</div>
+
+---
+
+<div align="center">
+
+## Uma jornada em constante evolução
+Assim como minha carreira, este mapa não é definitivo.
+Novas experiências, conhecimentos e oportunidades poderão transformar meus objetivos e ampliar minhas perspectivas profissionais.
+**Construir uma carreira não significa ter todas as respostas, mas estar disposto a aprender, evoluir e descobrir novas possibilidades.**
+
+<br>
+
+---
+
+### 👨‍💻 Desenvolvido por Gabriel Oliveira
+
+Projeto realizado como parte das atividades do **PROA**.
+
+<a href="https://github.com/GabrielC0liveira">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://gabrielc0liveira.github.io/MapaCarreira/">
+  <img src="https://img.shields.io/badge/Mapa_de_Carreira-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mapa de Carreira">
+</a>
+<a href="https://www.linkedin.com/in/gabrielcavaloliveira/">
+  <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+</div>
